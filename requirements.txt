@@ -1,0 +1,26 @@
+# Core ML
+transformers==4.40.0
+torch==2.2.2
+datasets==2.19.0
+tokenizers==0.19.1
+seqeval==1.2.2
+peft==0.10.0          # Optional: for LoRA fine-tuning
+
+# OCR (optional – needed for image input)
+pytesseract==0.3.10
+Pillow==10.3.0
+
+# API
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9  # needed for UploadFile
+
+# UI
+streamlit==1.34.0
+
+# QA (optional backends)
+openai==1.25.0         # for GPT-3.5 QA mode
+requests==2.31.0       # for Ollama mode
+
+# Utilities
+numpy==1.26.4
